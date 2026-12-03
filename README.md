@@ -46,10 +46,17 @@ The dataset contains numerical air quality measurements, including:
 
 The project includes four main visualisations:
 
-1. PM2.5 Distribution – Histogram.
-2. Correlation Between Air Quality Variables – Heatmap.
-3. Optimal Number of Clusters – Elbow Method.
-4. CO2 vs Temperature – Linear Regression.
+### 1. PM2.5 Distribution
+![PM2.5 Histogram](images/plot1_pm25_histogram.png)
+
+### 2. Correlation Heatmap
+![Correlation Heatmap](images/plot3_correlation_heatmap.png)
+
+### 3. Elbow Method
+![Elbow Method](images/plot4_elbow_method.png)
+
+### 4. Linear Regression
+![CO2 vs Temperature Regression](images/plot6_regression_line.png)
 
 ## Installation and Execution
 
