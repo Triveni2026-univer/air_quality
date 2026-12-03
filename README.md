@@ -47,16 +47,16 @@ The dataset contains numerical air quality measurements, including:
 The project includes four main visualisations:
 
 ### 1. PM2.5 Distribution
-![PM2.5 Histogram](images/plot1_pm25_histogram.png)
+![PM2.5 Histogram](plot1_pm25_histogram.png)
 
 ### 2. Correlation Heatmap
-![Correlation Heatmap](images/plot3_correlation_heatmap.png)
+![Correlation Heatmap](plot3_correlation_heatmap.png)
 
 ### 3. Elbow Method
-![Elbow Method](images/plot4_elbow_method.png)
+![Elbow Method](plot4_elbow_method.png)
 
 ### 4. Linear Regression
-![CO2 vs Temperature Regression](images/plot6_regression_line.png)
+![CO2 vs Temperature Regression](plot6_regression_line.png)
 
 ## Installation and Execution
 
